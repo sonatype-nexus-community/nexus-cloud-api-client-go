@@ -9,3 +9,4 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 )
 
+retract v0.0.1 // release pipeline test, not a supported version; use v1.YYYYWW.PATCH versions

@@ -7,8 +7,8 @@ This module is **generated** from the Sonatype Nexus Repository **Cloud** OpenAP
 Do not open pull requests or issues against generated code here - use the generator repository.
 
 - Cloud spec version: `3.100.0-SNAPSHOT` (SHA256 `225ed92d83554f0d94cdca617685257fe6755ad47af6e686fc4be6b777900a9c`)
-- Versions are `v0.MINOR.PATCH`: MINOR changes on breaking spec changes, PATCH on additive changes
-  and pipeline fixes. See the generator repository's README for the full scheme.
+- Versions are date based, `v1.YYYYWW.PATCH` (ISO year and week of the release, then a counter for
+  further releases in that week). See the generator repository's README for the full scheme.
 - For on-premises Nexus Repository use [nexus-repo-api-client-go](https://github.com/sonatype-nexus-community/nexus-repo-api-client-go).
 
 This documents the available APIs into [Sonatype Nexus Repository Cloud](https://www.sonatype.com/products/nexus-repository-cloud) as of spec version 3.100.0-SNAPSHOT. See the [help site](https://help.sonatype.com/en/nexus-repository.html) for documentation.
