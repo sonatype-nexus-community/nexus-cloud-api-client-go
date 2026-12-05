@@ -1,0 +1,72 @@
+# MavenAttributes
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**LayoutPolicy** | **string** | Validate that all paths are maven artifact or metadata paths | 
+**VersionPolicy** | **string** | What type of artifacts does this repository store? | 
+
+## Methods
+
+### NewMavenAttributes
+
+`func NewMavenAttributes(layoutPolicy string, versionPolicy string, ) *MavenAttributes`
+
+NewMavenAttributes instantiates a new MavenAttributes object
+This constructor will assign default values to properties that have it defined,
+and makes sure properties required by API are set, but the set of arguments
+will change when the set of required properties is changed
+
+### NewMavenAttributesWithDefaults
+
+`func NewMavenAttributesWithDefaults() *MavenAttributes`
+
+NewMavenAttributesWithDefaults instantiates a new MavenAttributes object
+This constructor will only assign default values to properties that have it defined,
+but it doesn't guarantee that properties required by API are set
+
+### GetLayoutPolicy
+
+`func (o *MavenAttributes) GetLayoutPolicy() string`
+
+GetLayoutPolicy returns the LayoutPolicy field if non-nil, zero value otherwise.
+
+### GetLayoutPolicyOk
+
+`func (o *MavenAttributes) GetLayoutPolicyOk() (*string, bool)`
+
+GetLayoutPolicyOk returns a tuple with the LayoutPolicy field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLayoutPolicy
+
+`func (o *MavenAttributes) SetLayoutPolicy(v string)`
+
+SetLayoutPolicy sets LayoutPolicy field to given value.
+
+
+### GetVersionPolicy
+
+`func (o *MavenAttributes) GetVersionPolicy() string`
+
+GetVersionPolicy returns the VersionPolicy field if non-nil, zero value otherwise.
+
+### GetVersionPolicyOk
+
+`func (o *MavenAttributes) GetVersionPolicyOk() (*string, bool)`
+
+GetVersionPolicyOk returns a tuple with the VersionPolicy field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVersionPolicy
+
+`func (o *MavenAttributes) SetVersionPolicy(v string)`
+
+SetVersionPolicy sets VersionPolicy field to given value.
+
+
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+
