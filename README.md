@@ -684,7 +684,6 @@ Class | Method | HTTP request | Description
  - [PypiGroupRepositoryApiRequest](docs/PypiGroupRepositoryApiRequest.md)
  - [PypiHostedApiRepository](docs/PypiHostedApiRepository.md)
  - [PypiHostedRepositoryApiRequest](docs/PypiHostedRepositoryApiRequest.md)
- - [PypiProxyApiRepository](docs/PypiProxyApiRepository.md)
  - [PypiProxyRepositoryApiRequest](docs/PypiProxyRepositoryApiRequest.md)
  - [RGroupApiRepository](docs/RGroupApiRepository.md)
  - [RGroupRepositoryApiRequest](docs/RGroupRepositoryApiRequest.md)

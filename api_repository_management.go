@@ -12341,7 +12341,7 @@ type ApiGetPypiProxyRepositoryRequest struct {
 	repositoryName string
 }
 
-func (r ApiGetPypiProxyRepositoryRequest) Execute() (*PypiProxyApiRepository, *http.Response, error) {
+func (r ApiGetPypiProxyRepositoryRequest) Execute() (*PyPiProxyApiRepository, *http.Response, error) {
 	return r.ApiService.GetPypiProxyRepositoryExecute(r)
 }
 
@@ -12361,13 +12361,13 @@ func (a *RepositoryManagementAPIService) GetPypiProxyRepository(ctx context.Cont
 }
 
 // Execute executes the request
-//  @return PypiProxyApiRepository
-func (a *RepositoryManagementAPIService) GetPypiProxyRepositoryExecute(r ApiGetPypiProxyRepositoryRequest) (*PypiProxyApiRepository, *http.Response, error) {
+//  @return PyPiProxyApiRepository
+func (a *RepositoryManagementAPIService) GetPypiProxyRepositoryExecute(r ApiGetPypiProxyRepositoryRequest) (*PyPiProxyApiRepository, *http.Response, error) {
 	var (
 		localVarHTTPMethod   = http.MethodGet
 		localVarPostBody     interface{}
 		formFiles            []formFile
-		localVarReturnValue  *PypiProxyApiRepository
+		localVarReturnValue  *PyPiProxyApiRepository
 	)
 
 	localBasePath, err := a.client.cfg.ServerURLWithContext(r.ctx, "RepositoryManagementAPIService.GetPypiProxyRepository")

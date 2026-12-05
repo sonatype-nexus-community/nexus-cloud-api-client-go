@@ -5102,7 +5102,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/PypiProxyApiRepository"
+                $ref: "#/components/schemas/PyPiProxyApiRepository"
           description: successful operation
       summary: Get repository
       tags:
@@ -22859,6 +22859,52 @@ components:
       - storage
       type: object
     PyPiProxyApiRepository:
+      example:
+        replication:
+          assetPathRegex: assetPathRegex
+          preemptivePullEnabled: false
+        httpClient:
+          blocked: false
+          autoBlock: true
+          connection:
+            userAgentSuffix: userAgentSuffix
+            retries: 0
+            enableCircularRedirects: false
+            enableCookies: false
+            useTrustStore: false
+            timeout: 60
+          authentication:
+            password: password
+            bearerToken: bearerToken
+            ntlmDomain: ntlmDomain
+            type: type
+            ntlmHost: ntlmHost
+            username: username
+        negativeCache:
+          timeToLive: 1440
+          enabled: true
+        format: pypi
+        storage:
+          strictContentTypeValidation: true
+        type: proxy
+        url: http://localhost:8081/repository/pypi-example
+        proxy:
+          preserveEncodedCharacters: false
+          contentMaxAge: 1440
+          metadataMaxAge: 1440
+          remoteUrl: https://remote.repository.com
+        routingRuleName: routingRuleName
+        cleanup:
+          policyNames:
+          - policyNames
+          - policyNames
+        firewall:
+          mode: QUARANTINE
+        pypi:
+          removeQuarantinedVersions: true
+          suffix: /simple
+        name: internal
+        online: true
       properties:
         cleanup:
           $ref: "#/components/schemas/CleanupPolicyAttributes"
@@ -23058,70 +23104,6 @@ components:
       - online
       - storage
       type: object
-    PypiProxyApiRepository:
-      allOf:
-      - $ref: "#/components/schemas/PypiProxyRepositoryApiRequest"
-      - properties:
-          format:
-            default: pypi
-            type: string
-          type:
-            default: proxy
-            type: string
-          url:
-            type: string
-        required:
-        - format
-        - type
-        - url
-        type: object
-      example:
-        replication:
-          assetPathRegex: assetPathRegex
-          preemptivePullEnabled: false
-        httpClient:
-          blocked: false
-          autoBlock: true
-          connection:
-            userAgentSuffix: userAgentSuffix
-            retries: 0
-            enableCircularRedirects: false
-            enableCookies: false
-            useTrustStore: false
-            timeout: 60
-          authentication:
-            password: password
-            bearerToken: bearerToken
-            ntlmDomain: ntlmDomain
-            type: type
-            ntlmHost: ntlmHost
-            preemptive: false
-            username: username
-        negativeCache:
-          timeToLive: 1440
-          enabled: true
-        format: pypi
-        storage:
-          strictContentTypeValidation: true
-        type: proxy
-        url: url
-        proxy:
-          preserveEncodedCharacters: false
-          contentMaxAge: 1440
-          metadataMaxAge: 1440
-          remoteUrl: https://remote.repository.com
-        routingRuleName: routingRuleName
-        cleanup:
-          policyNames:
-          - policyNames
-          - policyNames
-        firewall:
-          mode: QUARANTINE
-        pypi:
-          removeQuarantinedVersions: true
-          suffix: /simple
-        name: internal
-        online: true
     PypiProxyRepositoryApiRequest:
       example:
         replication:

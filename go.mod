@@ -10,3 +10,4 @@ require (
 )
 
 retract v0.0.1 // release pipeline test, not a supported version; use v1.YYYYWW.PATCH versions
+retract v1.202649.0 // cannot be fetched: the module contained file names differing only by case (docs/PyPiProxyApiRepository.md vs docs/PypiProxyApiRepository.md); use v1.202649.1 or later
